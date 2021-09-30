@@ -1,0 +1,1 @@
+**NOTE -** Module and theme shouldn't have same machine name or else you will observe inconsistencies e.g. System will not load CSS, JS libraries of your theme. 
